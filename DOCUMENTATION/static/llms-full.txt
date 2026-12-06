@@ -28999,7 +28999,7 @@ Let's Encrypt rate-limits certificate issuance per domain (currently 5 duplicate
 
 ## Change the Traefik version
 
-The version is pinned in `traefik/Dockerfile` (`FROM traefik:v3.7`), not an env var. Edit the tag to the [release](https://github.com/traefik/traefik/releases) you want, then rebuild:
+The version is pinned in `traefik/Dockerfile` (`FROM traefik:v3.8`), not an env var. Edit the tag to the [release](https://github.com/traefik/traefik/releases) you want, then rebuild:
 
 <Tabs groupId="interface">
 <TabItem value="cli" label="Laradock CLI">

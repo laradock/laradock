@@ -1,4 +1,4 @@
-FROM traefik:v3.7
+FROM traefik:v3.8
 
 LABEL maintainer="Luis Coutinho <luis@luiscoutinho.pt>"
 
